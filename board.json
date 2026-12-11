@@ -1,0 +1,9 @@
+{
+  "squares": [
+    5,
+    4
+  ],
+  "square_mm": 95.0,
+  "marker_mm": 71.0,
+  "dictionary": "DICT_4X4_50"
+}

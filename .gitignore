@@ -1,0 +1,31 @@
+# Only the application and the tools used for the final tests are in this repository.
+# Everything is ignored, then each file that belongs in it is listed.
+*
+
+!.gitignore
+!requirements.txt
+!board.json
+
+# Application
+!main.py
+!UI.py
+!Camera.py
+!Initializer.py
+!PoseModel.py
+!PoseTracker.py
+!CalibrationEstimate.py
+!Helper.py
+!OneEuroFilter.py
+!BoardCalibration.py
+!PlacementMetrics.py
+!PoseView.py
+!CombinedView.py
+!State.py
+
+# Tools used to make the board, run the tests and analyse the recordings
+!tools/
+tools/*
+!tools/make_board.py
+!tools/run_test.py
+!tools/compare_calibrations.py
+!tools/placement_metrics.py
